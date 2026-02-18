@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ink & Insight — Professional Blog</title>
+  <meta name="description" content="A professional blog website for thoughtful articles, insights, and resources." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Playfair+Display:wght@700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <a class="brand" href="#">
+        <span class="brand-mark">I</span>
+        <span>Ink & Insight</span>
+      </a>
+      <button class="menu-toggle" aria-expanded="false" aria-controls="main-nav">Menu</button>
+      <nav id="main-nav" class="main-nav" aria-label="Main navigation">
+        <a href="#latest">Latest</a>
+        <a href="#categories">Categories</a>
+        <a href="#newsletter">Newsletter</a>
+        <a href="#about">About</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <p class="eyebrow">EDITOR'S PICK</p>
+          <h1>Designing Better Content: A Professional Guide for Modern Blogs</h1>
+          <p class="lead">
+            Discover proven strategies for writing, structuring, and promoting compelling blog articles that build authority and trust.
+          </p>
+          <a class="btn-primary" href="#latest">Read Featured Article</a>
+        </div>
+        <article class="hero-card">
+          <img src="https://images.unsplash.com/photo-1455390582262-044cdead277a?auto=format&fit=crop&w=800&q=80" alt="Writer working on a laptop" />
+          <div class="hero-card-content">
+            <p class="meta">8 min read • Productivity</p>
+            <h2>How Top Writers Build a Repeatable Editorial Workflow</h2>
+            <p>Actionable frameworks to plan, draft, edit, and publish at a consistently high standard.</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="latest" class="section">
+      <div class="container">
+        <div class="section-head">
+          <h2>Latest Articles</h2>
+          <a href="#" class="text-link">View all posts →</a>
+        </div>
+
+        <div class="cards" id="post-grid">
+          <article class="post-card">
+            <img src="https://images.unsplash.com/photo-1456324463128-7ff6903988d8?auto=format&fit=crop&w=700&q=80" alt="Notebook and coffee" />
+            <div class="post-content">
+              <p class="meta">Branding • 6 min read</p>
+              <h3>Creating a Distinct Voice for Your Publication</h3>
+              <p>Build a recognizable editorial identity that resonates with the right audience.</p>
+            </div>
+          </article>
+
+          <article class="post-card">
+            <img src="https://images.unsplash.com/photo-1499750310107-5fef28a66643?auto=format&fit=crop&w=700&q=80" alt="Laptop and notes" />
+            <div class="post-content">
+              <p class="meta">Strategy • 7 min read</p>
+              <h3>From Idea to Outline: Faster Content Planning</h3>
+              <p>A practical process to turn rough concepts into publication-ready outlines.</p>
+            </div>
+          </article>
+
+          <article class="post-card">
+            <img src="https://images.unsplash.com/photo-1521737604893-d14cc237f11d?auto=format&fit=crop&w=700&q=80" alt="Team collaborating" />
+            <div class="post-content">
+              <p class="meta">Leadership • 5 min read</p>
+              <h3>Managing an Editorial Team Without Micromanaging</h3>
+              <p>How to set standards, streamline reviews, and maintain creative autonomy.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="categories" class="section section-soft">
+      <div class="container">
+        <h2>Popular Categories</h2>
+        <div class="chips">
+          <a href="#" class="chip">Content Strategy</a>
+          <a href="#" class="chip">SEO</a>
+          <a href="#" class="chip">Writing</a>
+          <a href="#" class="chip">Design</a>
+          <a href="#" class="chip">Growth</a>
+          <a href="#" class="chip">Productivity</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="newsletter" class="section">
+      <div class="container newsletter">
+        <div>
+          <h2>Get Weekly Insights</h2>
+          <p>Join professionals receiving concise, high-value writing and publishing tips every Friday.</p>
+        </div>
+        <form class="newsletter-form">
+          <label for="email" class="sr-only">Email address</label>
+          <input id="email" type="email" placeholder="you@company.com" required />
+          <button type="submit">Subscribe</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer id="about" class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <h3>Ink & Insight</h3>
+        <p>Professional publishing insights for writers, marketers, and editors.</p>
+      </div>
+      <div>
+        <h4>Explore</h4>
+        <ul>
+          <li><a href="#latest">Latest Posts</a></li>
+          <li><a href="#categories">Categories</a></li>
+          <li><a href="#newsletter">Newsletter</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Contact</h4>
+        <ul>
+          <li><a href="mailto:hello@inkandinsight.com">hello@inkandinsight.com</a></li>
+          <li><a href="#">LinkedIn</a></li>
+          <li><a href="#">X / Twitter</a></li>
+        </ul>
+      </div>
+    </div>
+    <p class="copyright">© <span id="year"></span> Ink & Insight. All rights reserved.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
